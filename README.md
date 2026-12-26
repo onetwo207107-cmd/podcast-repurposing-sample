@@ -14,15 +14,15 @@ toolkit for solo podcasters and interview YouTubers.
 ## Run it
 
 ```bash
-python3 chapter_extract.py examples/episode-raw.vtt
+python3 chapter_extract.py episode-raw.vtt
 python3 chapter_extract.py your-episode.srt --min-chapter 90 --out chapters.json
 ```
 
 Output on the included 6-minute sample episode (an original fictional show, "The Corner Booth",
-written for this kit — `examples/chapter-sample.txt`):
+written for this kit — `chapters-sample.txt`):
 
 ```text
-# examples/episode-raw.vtt · 120 cues · 05:58 · 5 chapters
+# episode-raw.vtt · 120 cues · 05:58 · 5 chapters
 00:00 Welcome Back to the Corner Booth
 01:52 How the Page is Built
 03:08 The First Batch of Loaves Started Coming Out on Time

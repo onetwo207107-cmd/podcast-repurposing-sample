@@ -32,9 +32,12 @@ written for this kit — `examples/chapter-sample.txt`):
 
 ## How the chapter score works
 
-Every sentence boundary is scored: `0.20 · pause + 0.35 · transition phrase + 0.22 · question
-+ 0.45 · topic novelty + 0.05 · complete sentence`. Candidates are taken from the top down while
-they stay at least `--min-chapter` seconds apart (default 60), capped at `--max-chapters` (12).
+Every sentence boundary is scored:
+
+`0.20 · pause + 0.35 · transition phrase + 0.22 · question + 0.45 · topic novelty + 0.05 · complete sentence`
+
+Candidates are taken from the top down while they stay at least `--min-chapter` seconds apart
+(default 60), capped at `--max-chapters` (12).
 Chapter 1 is always `00:00`. Titles are the first informative statement of the chapter, with
 leading discourse markers stripped.
 
